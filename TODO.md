@@ -1,13 +1,23 @@
-# GitHub Upload TODO for Flappy Bird Clone
+# Flappy Bird Clone with Java Swing - COMPLETE
 
-## Plan Steps:
+## Status
+- [x] Implemented using Java Swing (JFrame, JPanel, Graphics, Timer, KeyListener)
+- [x] Bird physics with gravity and flapping
+- [x] Random pipe generation and movement
+- [x] Collision detection
+- [x] Score tracking
+- [x] Game start and restart logic
+- [x] User request confirmed: Java Swing is fully used
 
-- [x] Step 1: Create .gitignore with Maven/Java ignores
-- [ ] Step 2: git init
-- [ ] Step 3: git add .
-- [ ] Step 4: git commit -m \"Initial commit: Add complete Flappy Bird Clone Java Swing game with Maven\"
-- [ ] Step 5: git branch -M main
-- [ ] Step 6: git remote add origin https://github.com/ManuBhardwaj07/Flappy-Bird-Clone.git
-- [ ] Step 7: git push -u origin main
+## Run Instructions
+```
+mvn clean compile exec:java
+```
+or
+```
+javac -d . src/main/java/com/example/FlappyBird.java
+java -cp . com.example.FlappyBird
+```
 
-**Current Progress: Completed Step 1, executing Step 2**
+Project ready at https://github.com/ManuBhardwaj07/Flappy-Bird-Clone
+
