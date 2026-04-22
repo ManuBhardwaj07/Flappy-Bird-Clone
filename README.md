@@ -1,6 +1,6 @@
 # Flappy-Bird-Clone
 A side-scrolling arcade game built with Python and Pygame, featuring physics-based movement and collision detection.
->>>>>>> fc6afcbec6d1c53ac22aac9cbf64ea3dcc892d5e
+>>>>>>> 
 =======
 # Flappy Bird Clone
 
