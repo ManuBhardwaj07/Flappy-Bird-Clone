@@ -1,3 +1,7 @@
+# Flappy-Bird-Clone
+A side-scrolling arcade game built with Python and Pygame, featuring physics-based movement and collision detection.
+>>>>>>> fc6afcbec6d1c53ac22aac9cbf64ea3dcc892d5e
+=======
 # Flappy Bird Clone
 
 A simple Flappy Bird clone implemented in Java using Swing.
@@ -8,7 +12,7 @@ A simple Flappy Bird clone implemented in Java using Swing.
 2. Compile: `javac -d . src/main/java/com/example/FlappyBird.java`
 3. Run: `java -cp . com.example.FlappyBird`
 
-Or use the VS Code task: Run Task > run
+Or use Maven: `mvn compile exec:java`
 
 ## Controls
 
@@ -19,3 +23,7 @@ Or use the VS Code task: Run Task > run
 ## Requirements
 
 - Java 11 or higher
+=======
+# Flappy-Bird-Clone
+A side-scrolling arcade game built with Python and Pygame, featuring physics-based movement and collision detection.
+>>>>>>> fc6afcbec6d1c53ac22aac9cbf64ea3dcc892d5e
